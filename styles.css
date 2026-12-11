@@ -297,6 +297,34 @@ body.nav-open .nav-cta:hover {
   justify-content: center;
   padding: calc(var(--nav) + 2.75rem) 0 1.75rem;
   position: relative;
+  overflow: hidden;
+}
+
+.hero-mark-frame {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(48vw, 680px);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-mark {
+  position: absolute;
+  right: 0.08em;
+  top: 46%;
+  margin: 0;
+  transform: translateY(-50%);
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(6.8rem, 11.5vw, 10.5rem);
+  line-height: 0.78;
+  letter-spacing: -0.07em;
+  color: rgba(183, 236, 255, 0.08);
+  -webkit-text-stroke: 2px rgba(183, 236, 255, 0.78);
+  user-select: none;
 }
 
 .hero::after {
@@ -328,12 +356,20 @@ body.nav-open .nav-cta:hover {
 }
 
 .hero h1 {
-  max-width: 14ch;
-  font-size: clamp(3.6rem, 6.6vw, 6.2rem);
+  position: relative;
+  z-index: 1;
+  max-width: 11ch;
+  font-size: clamp(4rem, 7.4vw, 7rem);
   font-weight: 500;
-  letter-spacing: -0.04em;
-  line-height: 0.94;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
   color: #ffffff;
+}
+
+.hero h1 em {
+  font-style: italic;
+  font-weight: 500;
+  color: #b7ecff;
 }
 
 .deck {
@@ -1377,8 +1413,12 @@ body.nav-open .nav-cta:hover {
   }
 
   .hero h1 {
-    max-width: 14ch;
-    font-size: clamp(2.9rem, 11vw, 4.4rem);
+    max-width: 12ch;
+    font-size: clamp(3rem, 11vw, 4.6rem);
+  }
+
+  .hero-mark-frame {
+    display: none;
   }
 
 }
