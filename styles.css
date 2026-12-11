@@ -1003,10 +1003,9 @@ body.nav-open .nav-cta:hover {
 
 .founder-photo img {
   width: 100%;
-  height: auto;
-  aspect-ratio: 726 / 655;
+  height: 220px;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 22%;
   display: block;
 }
 
@@ -1034,12 +1033,15 @@ body.nav-open .nav-cta:hover {
 }
 
 .studio-panel dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1.25rem;
   margin: 0;
-  padding: 0.9rem 1.4rem 0.4rem;
+  padding: 0.35rem 1.4rem 0.7rem;
 }
 
 .studio-panel div {
-  padding: 0.95rem 0;
+  padding: 0.65rem 0;
   border-top: 1px solid var(--line-light);
 }
 
