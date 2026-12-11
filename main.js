@@ -46,19 +46,6 @@
     document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-in"));
   }
 
-  const portrait = document.querySelector(".hero-visual");
-  if (portrait && !motion) {
-    portrait.addEventListener("pointermove", (event) => {
-      const rect = portrait.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      portrait.style.transform = `rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 7).toFixed(2)}deg)`;
-    });
-    portrait.addEventListener("pointerleave", () => {
-      portrait.style.transform = "";
-    });
-  }
-
   document.querySelectorAll("[data-dialog]").forEach((trigger) => {
     trigger.addEventListener("click", (event) => {
       const dialog = document.getElementById(trigger.dataset.dialog);
