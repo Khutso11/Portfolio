@@ -170,17 +170,21 @@ body.nav-open .nav {
 }
 
 .brand-mark {
-  width: 36px;
-  height: 36px;
+  width: 46px;
+  height: 46px;
   display: block;
   flex: none;
-  border-radius: 10px;
-  box-shadow: 0 8px 18px rgba(4, 24, 38, 0.28);
+  border-radius: 13px;
+  box-shadow:
+    0 0 0 1px rgba(200, 241, 255, 0.55),
+    0 10px 22px rgba(4, 20, 34, 0.38);
 }
 
 .nav.is-scrolled .brand-mark,
 body.nav-open .brand-mark {
-  box-shadow: 0 0 0 1px rgba(12, 76, 110, 0.14), 0 6px 14px rgba(12, 76, 110, 0.12);
+  box-shadow:
+    0 0 0 1px rgba(12, 76, 110, 0.08),
+    0 8px 18px rgba(8, 52, 76, 0.32);
 }
 
 .brand-lockup {
@@ -192,7 +196,7 @@ body.nav-open .brand-mark {
 .brand-name {
   font-weight: 600;
   letter-spacing: 0.16em;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
 }
 
 .brand-sub {
@@ -1244,9 +1248,10 @@ body.nav-open .nav-cta:hover {
 }
 
 .footer-mark img {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  box-shadow: 0 0 0 1px rgba(200, 241, 255, 0.35), 0 8px 18px rgba(0, 0, 0, 0.28);
 }
 
 .footer p {

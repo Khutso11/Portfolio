@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="MTCX">
-  <rect width="64" height="64" rx="15" fill="#F4F9FC"/>
-  <path fill="#0C4C6E" d="M13 51V15h9.5L32 31l9.5-16H51v36h-9.5V33L32 46l-9.5-13v18H13z"/>
+  <defs>
+    <linearGradient id="mtcx" x1="6" y1="2" x2="60" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C9BC9"/>
+      <stop offset="0.42" stop-color="#0C4C6E"/>
+      <stop offset="1" stop-color="#041E2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#mtcx)"/>
+  <rect x="1.6" y="1.6" width="60.8" height="60.8" rx="14.5" fill="none" stroke="#C8F1FF" stroke-width="1.6"/>
+  <path fill="#F7FCFF" d="M13 51V14h9.2L32 30.6 41.8 14H51v37h-9V32.4L32 45.2 22 32.4V51H13z"/>
 </svg>
