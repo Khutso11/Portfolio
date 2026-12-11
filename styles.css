@@ -592,7 +592,6 @@ body.nav-open .nav-cta:hover {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.7s ease;
 }
 
 .viz-swift {
@@ -643,16 +642,44 @@ body.nav-open .nav-cta:hover {
   object-position: center;
   border-radius: 18px;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.38);
-}
-.viz-stokwise img { object-position: center center; }
-.viz-shoxy img { object-position: center top; }
-
-.work-card:hover .viz img {
-  transform: scale(1.06);
+  animation: phone-float 5.4s ease-in-out infinite;
 }
 
-.work-card:hover .viz-swift img {
-  transform: none;
+.viz-swift img:last-of-type {
+  animation-delay: -2.7s;
+}
+
+.viz-swift::before,
+.viz-swift::after {
+  animation: label-breathe 5.4s ease-in-out infinite;
+}
+
+.viz-stokwise img {
+  object-position: center center;
+  transform-origin: center 28%;
+  animation: frame-drift 14s ease-in-out infinite;
+}
+
+.viz-shoxy img {
+  object-position: center top;
+  transform-origin: center 18%;
+  animation: frame-drift 16s ease-in-out infinite;
+  animation-delay: -5s;
+}
+
+@keyframes phone-float {
+  0%, 100% { transform: translateY(6px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes frame-drift {
+  0%, 100% { transform: scale(1.06) translateY(0); }
+  50% { transform: scale(1.14) translateY(-5%); }
+}
+
+@keyframes label-breathe {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.95; }
 }
 
 .work-card-lead .viz {
@@ -1404,6 +1431,8 @@ body.nav-open .nav-cta:hover {
   .nav,
   .hero::after,
   .viz img,
+  .viz-swift::before,
+  .viz-swift::after,
   .more,
   .case,
   .case::backdrop {
