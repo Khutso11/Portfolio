@@ -169,6 +169,20 @@ body.nav-open .nav {
   min-width: 0;
 }
 
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  display: block;
+  flex: none;
+  border-radius: 10px;
+  box-shadow: 0 8px 18px rgba(4, 24, 38, 0.28);
+}
+
+.nav.is-scrolled .brand-mark,
+body.nav-open .brand-mark {
+  box-shadow: 0 0 0 1px rgba(12, 76, 110, 0.14), 0 6px 14px rgba(12, 76, 110, 0.12);
+}
+
 .brand-lockup {
   display: flex;
   flex-direction: column;
@@ -1221,9 +1235,18 @@ body.nav-open .nav-cta:hover {
 }
 
 .footer-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
   margin: 0 0 0.6rem;
   letter-spacing: 0.18em;
   font-size: 0.95rem;
+}
+
+.footer-mark img {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
 }
 
 .footer p {
