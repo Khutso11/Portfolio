@@ -169,34 +169,56 @@ body.nav-open .nav {
   min-width: 0;
 }
 
-.brand-plate {
+.logo {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 0.16rem;
-  padding: 0.42rem 0.78rem 0.46rem;
-  border-radius: 12px;
-  background:
-    radial-gradient(22px 18px at 0% 0%, rgba(185, 236, 255, 0.5), transparent 72%),
-    linear-gradient(148deg, #1c9bc9 0%, #0c4c6e 46%, #041e2e 100%);
-  box-shadow:
-    0 0 0 1.5px rgba(200, 241, 255, 0.8),
-    0 10px 22px rgba(4, 20, 34, 0.38);
-}
-
-.brand-plate .brand-name {
-  color: #f7fcff;
-  font-size: 1.2rem;
-  letter-spacing: 0.2em;
+  align-items: flex-start;
   line-height: 1;
+  letter-spacing: 0;
 }
 
-.brand-plate .brand-sub {
-  color: rgba(247, 252, 255, 0.88);
-  opacity: 1;
-  font-size: 0.58rem;
+.logo-name {
+  display: inline-block;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.85rem;
   letter-spacing: 0.14em;
-  line-height: 1;
+  line-height: 0.8;
+  color: inherit;
+}
+
+.logo-name span {
+  color: #b7ecff;
+}
+
+.logo-name::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin-top: 0.38rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, currentColor 10%, #b7ecff 100%);
+}
+
+.logo-sub {
+  margin-top: 0.34rem;
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.86;
+}
+
+.nav.is-scrolled .logo-name span,
+body.nav-open .logo-name span {
+  color: #0a6d94;
+}
+
+.nav.is-scrolled .logo-name::after,
+body.nav-open .logo-name::after {
+  background: linear-gradient(90deg, #0c4c6e 0%, #1c9bc9 100%);
 }
 
 .nav-links {
@@ -1240,10 +1262,12 @@ body.nav-open .nav-cta:hover {
   font-size: 0.95rem;
 }
 
-.footer .brand-plate {
-  box-shadow:
-    0 0 0 1.5px rgba(200, 241, 255, 0.55),
-    0 8px 18px rgba(0, 0, 0, 0.28);
+.footer .logo-name span {
+  color: #b7ecff;
+}
+
+.footer .logo-name::after {
+  background: linear-gradient(90deg, #f7fcff 0%, #b7ecff 100%);
 }
 
 .footer p {
@@ -1570,18 +1594,14 @@ body.nav-open .nav-cta:hover {
     grid-template-columns: 2.5rem 1fr;
   }
 
-  .brand-plate {
-    padding: 0.34rem 0.58rem 0.36rem;
-  }
-
-  .brand-plate .brand-name {
-    font-size: 1rem;
-    letter-spacing: 0.16em;
-  }
-
-  .brand-plate .brand-sub {
-    font-size: 0.5rem;
+  .logo-name {
+    font-size: 1.45rem;
     letter-spacing: 0.1em;
+  }
+
+  .logo-sub {
+    font-size: 0.52rem;
+    letter-spacing: 0.12em;
   }
 
 }
