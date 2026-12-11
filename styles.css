@@ -997,30 +997,12 @@ body.nav-open .nav-cta:hover {
   overflow: hidden;
 }
 
-.founder-row {
-  display: grid;
-  grid-template-columns: 188px 1fr;
-  gap: 1rem;
-  align-items: end;
-  padding: 1rem 1.15rem 0.2rem;
-}
-
-.founder-photo {
-  margin: 0;
-}
-
-.founder-photo img {
-  width: 188px;
-  height: auto;
-  display: block;
-  border-radius: 14px;
-}
-
 .founder-id {
   display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  padding-bottom: 0.15rem;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.4rem 0.15rem;
 }
 
 .founder-id strong {
