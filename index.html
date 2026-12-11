@@ -1,440 +1,494 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Khutso Masia, a Software Developer specializing in mobile app and web development. Explore my portfolio, projects, and contact me for collaborations.">
-    <meta name="keywords" content="Software Developer, Web Development, Mobile Application, Portfolio, Frontend Development">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MTCX — M Tech Collective</title>
+  <meta name="description" content="MTCX is M Tech Collective, Masia’s software development studio. We design and build products, platforms, and tools meant to be lived in.">
+  <meta name="theme-color" content="#0c4c6e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=31">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "MTCX",
+    "alternateName": ["M Tech Collective", "Masia"],
+    "founder": {
+      "@type": "Person",
+      "name": "Khutso Masia"
+    },
+    "description": "Software development studio. M stands for Masia.",
+    "email": "hello@mtcx.studio",
+    "url": "https://mtechcollective.co.za",
+    "knowsAbout": ["Software development", "Product design", "Platform engineering"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-    <style>
-      .section__pic-container {
-          text-align: center;
-      }
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="MTCX, M Tech Collective, home">
+        <span class="brand-lockup">
+          <span class="brand-name">MTCX</span>
+          <span class="brand-sub">M Tech Collective</span>
+        </span>
+      </a>
 
-      .section__pic-container img {
-          border-radius: 50%;
-          width: 400px;
-          height: 400px;
-          object-fit: cover;
-          background-size: cover;
-          box-shadow: 0 0 20px 10px rgba(21, 26, 43, 0.5);
-          animation: glowing 1.5s infinite alternate;
-      }
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span></span><span></span>
+      </button>
 
-      @keyframes glowing {
-          0% {
-              box-shadow: 0 0 20px 10px rgba(79, 93, 93, 0.5);
-          }
-          100% {
-              box-shadow: 0 0 30px 20px rgb(83, 111, 130);
-          }
-      }
-      @media (max-width: 600px) {
-    .section__pic-container img {
-        width: 250px; 
-        height: 250px; 
-    }
-}
+      <nav class="nav-links" id="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#practice">Practice</a>
+        <a href="#method">Method</a>
+        <a href="#studio">Studio</a>
+        <a class="nav-cta" href="#contact">Start a brief</a>
+      </nav>
+    </div>
+  </header>
 
-      
-  </style>
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Khutso Masia</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Khutso Masia</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="kicker">M Tech Collective · Software studio</p>
+          <h1>Your company can rely on our software.</h1>
+          <p class="deck">MTCX is Khutso Masia’s studio for products, platforms, and the systems a business actually runs on. We design them, engineer them, and stay until they hold.</p>
+          <div class="hero-actions">
+            <a class="btn btn-fill" href="#work">View the work</a>
+            <a class="btn btn-line" href="#contact">Start a brief</a>
+          </div>
         </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
+
+        <figure class="hero-visual reveal">
+          <span class="hero-photo">
+            <img src="images/hero.jpg?v=15" alt="Khutso Masia, founder of MTCX" width="726" height="655">
+            <span class="hero-shine" aria-hidden="true"></span>
+          </span>
+          <figcaption class="hero-caption">
+            <span class="hero-mark" aria-hidden="true">KM</span>
+            <span class="hero-id">
+              <strong>Khutso Masia</strong>
+              <span>Founder · M Tech Collective</span>
+            </span>
+          </figcaption>
+        </figure>
       </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/WhatsApp Image 2024-09-30 at 17.54.06_1d3bd7fe.jpg" alt="Khutso Masia profile picture" />
+
+      <div class="wrap hero-meta">
+        <span>Product design</span>
+        <span>Platform engineering</span>
+        <span>TypeScript · React · Node · Postgres</span>
+        <span class="signal"><i></i>Accepting briefs</span>
       </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Khutso Masia</h1>
-        <p class="section__text__p2">Software Developer</p>
-        <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/Resume.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="scrollToContact()">
-            Contact Info
-          </button>
+    </section>
+
+    <section class="position" aria-labelledby="position-title">
+      <div class="wrap position-grid">
+        <div class="reveal">
+          <p class="index">01 — The name</p>
+          <h2 id="position-title">A house, then a studio.</h2>
         </div>
-        <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/khutso-masia-a297362b3/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/'"
-          />
+        <div class="position-copy reveal">
+          <p class="lede">The M in MTCX is Masia. In Catalonia a masia is the family farmhouse: stone walls, a shared table, rooms added only when the life of the house asks for them.</p>
+          <p>M Tech Collective builds software in that spirit. A small group of senior designers and engineers. Engagements we can stand in front of. Work that is still understandable a year after the launch dinner.</p>
+          <dl class="facts">
+            <div>
+              <dt>Who</dt>
+              <dd>Senior people, on the work itself.</dd>
+            </div>
+            <div>
+              <dt>Scope</dt>
+              <dd>From the interface down to the data.</dd>
+            </div>
+            <div>
+              <dt>Span</dt>
+              <dd>A brief, a build, and a season of keeping.</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container1">
-          <img
-            src="./assets/IMG-20240726-WA0001.jpg"
-            alt="Profile picture"
-            class="about-pic"        
-          />
-        </div>
 
-                        
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experience</h3>
-              <p>2+ years <br />Frontend Development</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>H. Mobile application and webdevelopment
-                <br />Diploma in Software Development</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              Eager and committed professional with a Higher Certificate in Mobile
-              Application and Web Development from Rosebank College. Currently pursuing
-              a career in software development, with a strong foundation in mobile
-              application and web development. Eager to leverage my skills and knowledge
-              to contribute effectively to a software development team
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-  src="./assets/arrow.png"
-  alt="Arrow icon"
-  class="icon arrow"
-  onclick="scrollToExperience()"
-/>
-</div>
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="all">
-        <div class="lefter">
-          <div class="text">Hosting</div>
-        </div>
-        <div class="left">
-          <div class="text">Web Design</div>
-        </div>
-        <div class="center">
-          <div class="explainer"><span>Hover me :))</span></div>
-          <div class="text">Frontend Development</div>
-          </div>
-        <div class="right">
-          <div class="text">Backend Development</div>
-        </div>
-        <div class="righter">
-          <div class="text">SEO</div>
-        </div>
-        </div>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>React</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>TypeScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Material UI</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>React Native</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Node JS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Java</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-  src="./assets/arrow.png"
-  alt="Arrow icon"
-  class="icon arrow"
-  onclick="scrollToProjects()"
-/>
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="index">02 — Work</p>
+          <h2 id="work-title">Work we have built.</h2>
+          <p>Three products from the studio. Each one is built and can be shown. None of them is on the public web yet.</p>
+        </header>
 
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
+        <div class="work-list">
+          <a class="work-card reveal" href="#case-swift" data-dialog="case-swift">
+            <div class="viz viz-swift">
+              <img src="images/swift.jpg?v=30" alt="The Swift welcome screen: every seat, every province" width="430" height="900">
+              <img src="images/swift-login.jpg?v=30" alt="The Swift log in screen" width="430" height="900">
             </div>
-            <h2 class="experience-sub-title project-title">Project One</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
+            <div class="work-copy">
+              <p class="work-index">01</p>
+              <h3>Swift</h3>
+              <p>Riders book a seat or a private car between provinces. Drivers post the corridor and fill the seats. Each person is checked with an ID and a facial scan before they travel.</p>
+              <p class="work-meta">Mobile application · Built, not public yet</p>
+              <span class="more">Open case →</span>
             </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-  src="./assets/arrow.png"
-  alt="Arrow icon"
-  class="icon arrow"
-  onclick="scrollToContact()"
-/>
+          </a>
 
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:Khutsomasia72@gmail.com">Khutsomasia72@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/khutso-masia-a297362b3/">LinkedIn</a></p>
+          <a class="work-card reveal" href="#case-stokwise" data-dialog="case-stokwise">
+            <div class="viz viz-stokwise">
+              <img src="images/stokwise.jpg?v=25" alt="The Stokwise sign-in screen, with contributions, balances, reminders, and reports" width="1440" height="980">
+            </div>
+            <div class="work-copy">
+              <p class="work-index">02</p>
+              <h3>Stokwise</h3>
+              <p>A shared register for a stokvel. Administrators, treasurers, and members see who belongs, what is due, what has been paid, and what is still outstanding.</p>
+              <p class="work-meta">Web and mobile · Built, not public yet</p>
+              <span class="more">Open case →</span>
+            </div>
+          </a>
+
+          <a class="work-card reveal" href="#case-shoxy" data-dialog="case-shoxy">
+            <div class="viz viz-shoxy">
+              <img src="images/shoxy.jpg?v=25" alt="The Shoxy’s website, with services for modern, bridal, matric, and kiddies wear" width="1440" height="980">
+            </div>
+            <div class="work-copy">
+              <p class="work-index">03</p>
+              <h3>Shoxy</h3>
+              <p>A website for Shoxy’s Modern African Designs. Bridal, matric dance, ready-to-wear, kiddies, alterations, and sewing training, with a way to call or message the studio.</p>
+              <p class="work-meta">Website · Built, not public yet</p>
+              <span class="more">Open case →</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+
+    <section class="practice" id="practice" aria-labelledby="practice-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="index">03 — Practice</p>
+          <h2 id="practice-title">What the studio takes on.</h2>
+        </header>
+        <ol class="practice-list">
+          <li class="reveal">
+            <span>01</span>
+            <div>
+              <h3>Product engineering</h3>
+              <p>Web and mobile products from the first honest sketch through production. Design and engineering in the same conversation, so the thing you approve is the thing that ships.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>02</span>
+            <div>
+              <h3>Platforms</h3>
+              <p>APIs, data models, identity, billing, and the quiet machinery under a product. Built to be read by the next person, not just run by the current one.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>03</span>
+            <div>
+              <h3>Interface</h3>
+              <p>Product UI and design systems with a point of view. Typography, rhythm, and the unglamorous states: empty, loading, wrong, and half-finished.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>04</span>
+            <div>
+              <h3>Applied intelligence</h3>
+              <p>Models put to work inside a real workflow — retrieval, drafting, classification, review. Wired to your data, with a person still accountable for the result.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span>05</span>
+            <div>
+              <h3>Stewardship</h3>
+              <p>After launch we stay for the hardening, the performance, and the next room the product needs. Handover is a shared document and a call, not a zip file.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="fluent reveal">
+          <p>Fluent in</p>
+          <ul>
+            <li>TypeScript</li>
+            <li>React</li>
+            <li>Node</li>
+            <li>Python</li>
+            <li>Postgres</li>
+            <li>Swift</li>
+            <li>Kotlin</li>
+            <li>AWS</li>
+            <li>Azure</li>
           </ul>
         </div>
+      </div>
+    </section>
+
+    <section class="method" id="method" aria-labelledby="method-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="index">04 — Method</p>
+          <h2 id="method-title">How a season with us goes.</h2>
+        </header>
+        <ol class="method-list">
+          <li class="reveal">
+            <span>01</span>
+            <h3>Listen</h3>
+            <p>A short written brief before anyone builds. We name the constraint, the user, and what “done” will mean in the business.</p>
+          </li>
+          <li class="reveal">
+            <span>02</span>
+            <h3>Shape</h3>
+            <p>Interface, model, and plan in one pass. You see a working slice early enough that changing direction is still cheap.</p>
+          </li>
+          <li class="reveal">
+            <span>03</span>
+            <h3>Raise</h3>
+            <p>Build in the open, week by week, with the people who will operate it. No separate “delivery team” arrives halfway through.</p>
+          </li>
+          <li class="reveal">
+            <span>04</span>
+            <h3>Keep</h3>
+            <p>We document, sit with your team, and remain on call for the season after launch. The house should still make sense when we are not in the room.</p>
+          </li>
+        </ol>
+
+        <div class="season reveal">
+          <h3>Who is in the room.</h3>
+          <dl>
+            <div>
+              <dt>In the room</dt>
+              <dd>A designer and an engineer from the studio. You, and the person who will run the product when we are not there.</dd>
+            </div>
+            <div>
+              <dt>How long</dt>
+              <dd>About twelve weeks once the brief is clear. Longer when the system asks for another room. We say so before we start.</dd>
+            </div>
+            <div>
+              <dt>You leave with</dt>
+              <dd>The product in production, the repository, and a written handover a new teammate can read without us in the room.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio" id="studio" aria-labelledby="studio-title">
+      <div class="wrap studio-grid">
+        <div class="reveal">
+          <p class="index">05 — Studio</p>
+          <h2 id="studio-title">Few people, close to the work.</h2>
+          <div class="essay">
+            <p>Masia is a house before it is a brand. MTCX is the studio inside it: designers and engineers who build for companies that have outgrown their tools, and for teams starting something they intend to keep.</p>
+            <p>We are few, on purpose. You meet the people who will do the work, and they are still there at the end of the season. We would rather take fewer engagements than dilute one.</p>
+            <p>The studio is remote. We work alongside the teams who hire us, wherever they sit. The name is Catalan. The practice is portable.</p>
+          </div>
+          <figure class="note">
+            <figcaption>A note from the studio</figcaption>
+            <blockquote>
+              <h3>Build the room you can return to.</h3>
+              <p>Software that only its authors can change is a room with the key still in the lock. We would rather leave a smaller system, named clearly, than a large one that needs us to explain it. The next season should be able to start without a tour.</p>
+            </blockquote>
+          </figure>
+        </div>
+        <aside class="studio-panel reveal">
+          <img src="images/studio.jpg" alt="A bright studio room with a long table and daylight" width="1200" height="800">
+          <dl>
+            <div>
+              <dt>Founder</dt>
+              <dd>Khutso Masia</dd>
+            </div>
+            <div>
+              <dt>Studio</dt>
+              <dd>MTCX · M Tech Collective</dd>
+            </div>
+            <div>
+              <dt>Named for</dt>
+              <dd>Masia</dd>
+            </div>
+            <div>
+              <dt>Practice</dt>
+              <dd>Software design &amp; engineering</dd>
+            </div>
+            <div>
+              <dt>Where</dt>
+              <dd>Remote</dd>
+            </div>
+            <div>
+              <dt>Cadence</dt>
+              <dd>A small number of engagements at a time</dd>
+            </div>
+            <div>
+              <dt>Write</dt>
+              <dd><a href="mailto:hello@mtcx.studio">hello@mtcx.studio</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="index">06 — Contact</p>
+          <h2 id="contact-title">Tell us what you are building.</h2>
+          <p class="lede">A paragraph is enough to begin. We read every brief, and we reply with an honest read of whether the studio is the right room for it.</p>
+          <p class="contact-mail">Or write directly to <a href="mailto:hello@mtcx.studio">hello@mtcx.studio</a></p>
+        </div>
+
+        <form class="brief reveal" action="mailto:hello@mtcx.studio" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="org">Organization</label>
+            <input id="org" name="org" type="text" autocomplete="organization">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="need">What you need</label>
+              <select id="need" name="need">
+                <option>A website</option>
+                <option>An application</option>
+                <option>A system</option>
+                <option>A new product</option>
+                <option>A rebuild of something that already runs</option>
+                <option>A platform or API</option>
+                <option>A senior pair, embedded</option>
+                <option>Help shaping the brief</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="when">Timing</label>
+              <select id="when" name="when">
+                <option>As soon as the brief is clear</option>
+                <option>This quarter</option>
+                <option>This half-year</option>
+                <option>Exploring</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">The work</label>
+            <textarea id="message" name="message" required placeholder="What exists today, who it is for, and what has to be true when this season ends."></textarea>
+          </div>
+          <div class="form-foot">
+            <button class="btn btn-fill btn-ink" type="submit">Send the brief</button>
+            <p class="form-note" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-mark">MTCX</p>
+        <p>M Tech Collective. M stands for Masia. A software studio for work that has to last.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#work">Work</a>
+        <a href="#practice">Practice</a>
+        <a href="#method">Method</a>
+        <a href="#studio">Studio</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <p>Copyright &#169; 2024 Khutso Masia. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+      <div class="footer-end">
+        <a href="mailto:hello@mtcx.studio">hello@mtcx.studio</a>
+        <p>© <span id="year">2026</span> MTCX</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="case" id="case-swift" aria-labelledby="swift-title">
+    <div class="case-top">
+      <p>01 — Swift</p>
+      <button type="button" data-close>Close</button>
+    </div>
+    <h3 id="swift-title">Interprovincial trips across South Africa.</h3>
+    <div class="case-grid">
+      <div>
+        <h4>What it is</h4>
+        <p>Two apps for the same road. Riders search a corridor, then book a seat or a private car. Drivers post a departure and fill the seats.</p>
+        <h4>What we built</h4>
+        <p>Sign-up and login, an ID check and a facial scan, search, checkout, and the driver side for posting corridors. The routes in the product include Johannesburg to Cape Town, Durban, and Polokwane.</p>
+        <h4>Where it stands</h4>
+        <p>Built and runnable. It is not on the public app stores yet.</p>
+      </div>
+      <dl>
+        <div><dt>Kind</dt><dd>Product</dd></div>
+        <div><dt>Surface</dt><dd>Rider app and driver app</dd></div>
+        <div><dt>Stack</dt><dd>React Native, Expo, .NET</dd></div>
+        <div><dt>Status</dt><dd>Built, not public yet</dd></div>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="case-stokwise" aria-labelledby="stokwise-title">
+    <div class="case-top">
+      <p>02 — Stokwise</p>
+      <button type="button" data-close>Close</button>
+    </div>
+    <h3 id="stokwise-title">One register for the stokvel.</h3>
+    <div class="case-grid">
+      <div>
+        <h4>What it is</h4>
+        <p>A stokvel manager for the people who run the group and the people who belong to it. The month’s money has one place.</p>
+        <h4>What we built</h4>
+        <p>A web app, a phone app, and an API. Membership, the monthly due, payments, and what is still outstanding sit in one register. A member can pay their own contribution. Stripe takes the payment when the keys are set.</p>
+        <h4>Where it stands</h4>
+        <p>Built and runnable on a local machine. It is not on a public address yet.</p>
+      </div>
+      <dl>
+        <div><dt>Kind</dt><dd>Product</dd></div>
+        <div><dt>Surface</dt><dd>Web, mobile, and API</dd></div>
+        <div><dt>Stack</dt><dd>React, Node, Postgres, React Native, Stripe</dd></div>
+        <div><dt>Status</dt><dd>Built, not public yet</dd></div>
+      </dl>
+    </div>
+  </dialog>
+
+  <dialog class="case" id="case-shoxy" aria-labelledby="shoxy-title">
+    <div class="case-top">
+      <p>03 — Shoxy</p>
+      <button type="button" data-close>Close</button>
+    </div>
+    <h3 id="shoxy-title">A site for the studio in Lenasia.</h3>
+    <div class="case-grid">
+      <div>
+        <h4>What it is</h4>
+        <p>The website for Shoxy’s Modern African Designs. The shop makes modern and traditional attire, and it trains people to sew.</p>
+        <h4>What we built</h4>
+        <p>One site for the services, the clothes, the training, and the visit. A person can call the studio or open WhatsApp from the page.</p>
+        <h4>Where it stands</h4>
+        <p>The site is built. It does not have a public address yet.</p>
+      </div>
+      <dl>
+        <div><dt>Kind</dt><dd>Website</dd></div>
+        <div><dt>For</dt><dd>Shoxy’s Modern African Designs, Lenasia</dd></div>
+        <div><dt>Surface</dt><dd>A single marketing site</dd></div>
+        <div><dt>Status</dt><dd>Built, not public yet</dd></div>
+      </dl>
+    </div>
+  </dialog>
+
+  <script src="main.js?v=7"></script>
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+</body>
 </html>
